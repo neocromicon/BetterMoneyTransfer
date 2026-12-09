@@ -1,0 +1,15 @@
+/target/
+/_build/
+/dist/
+/research/
+/backups/
+/release-review.txt
+*.dll
+*.lib
+*.pdb
+*.obj
+*.log
+*.bak
+*.exe
+*.rpf
+*.zip
