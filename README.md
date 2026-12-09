@@ -43,7 +43,7 @@ transaction limits.
 ## Requirements
 
 - Windows x64
-- GTA VI Xbox Series build 1.0.2.1 (1794606036)
+- The Game (1794606036)
 - Compatible LarpCity installation
 - ViceHook 0.3.2
 
